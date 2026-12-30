@@ -1,0 +1,30 @@
+{
+ "case": "index-title-only-names",
+ "paper": [
+  "§4.3"
+ ],
+ "input": {
+  "call": "index",
+  "args": {
+   "corpus": [
+    {
+     "title": "Ralph Rapson",
+     "text": "He was an architect."
+    },
+    {
+     "title": "",
+     "text": "Ralph Rapson was an architect."
+    },
+    {
+     "title": "Montebello, New York",
+     "text": "It is a village in Rockland County."
+    }
+   ],
+   "show": [
+    "entities"
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

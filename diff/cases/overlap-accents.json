@@ -1,0 +1,25 @@
+{
+ "case": "overlap-accents",
+ "paper": [
+  "§3"
+ ],
+ "input": {
+  "call": "overlap",
+  "args": {
+   "pairs": [
+    [
+     "Fernán Gómez film",
+     "Fernán Gómez actor"
+    ],
+    [
+     "Łódź city",
+     "Lodz city"
+    ]
+   ]
+  }
+ },
+ "compare": {
+  "abs": 1e-12
+ },
+ "known_difference": "§3: accented letters in the words of the lexical overlap"
+}

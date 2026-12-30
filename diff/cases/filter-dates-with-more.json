@@ -1,0 +1,39 @@
+{
+ "case": "filter-dates-with-more",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "chain_filter",
+  "args": {
+   "mentions": [
+    [
+     "May 1950",
+     "ORG"
+    ],
+    [
+     "July 4",
+     "EVENT"
+    ],
+    [
+     "1950-51",
+     "ORG"
+    ],
+    [
+     "12/05/1950",
+     "ORG"
+    ],
+    [
+     "1990s",
+     "ORG"
+    ],
+    [
+     "4 July 1776",
+     "EVENT"
+    ]
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": "§4.2 and §4.3: what is a date pattern, in the chain and in the index"
+}

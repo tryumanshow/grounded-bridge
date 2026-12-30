@@ -1,0 +1,14 @@
+{
+ "case": "chunk-short-article",
+ "paper": [
+  "§5"
+ ],
+ "input": {
+  "call": "chunk",
+  "args": {
+   "article": "One sentence. Another one! A third?"
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

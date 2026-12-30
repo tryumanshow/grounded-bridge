@@ -1,0 +1,24 @@
+{
+ "case": "cite-out-of-range",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [0] -> a",
+    "h2: [51] -> b",
+    "h3: [50] -> c",
+    "h4: [1] -> d",
+    "h5: [999] -> e"
+   ],
+   "selected": [
+    1
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

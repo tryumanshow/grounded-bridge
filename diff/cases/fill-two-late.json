@@ -1,0 +1,26 @@
+{
+ "case": "fill-two-late",
+ "paper": [
+  "§4.3"
+ ],
+ "input": {
+  "call": "fill",
+  "args": {
+   "chosen": [
+    3,
+    8
+   ],
+   "pool": [
+    4,
+    9,
+    2,
+    7,
+    1,
+    8,
+    3
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

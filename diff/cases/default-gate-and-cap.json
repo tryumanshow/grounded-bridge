@@ -1,0 +1,14 @@
+{
+ "case": "default-gate-and-cap",
+ "paper": [
+  "§4.3",
+  "Appendix E",
+  "Table 12"
+ ],
+ "input": {
+  "call": "defaults",
+  "args": {}
+ },
+ "compare": {},
+ "known_difference": null
+}

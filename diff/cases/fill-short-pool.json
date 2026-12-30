@@ -1,0 +1,21 @@
+{
+ "case": "fill-short-pool",
+ "paper": [
+  "§4.3"
+ ],
+ "input": {
+  "call": "fill",
+  "args": {
+   "chosen": [
+    2
+   ],
+   "pool": [
+    4,
+    2,
+    9
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

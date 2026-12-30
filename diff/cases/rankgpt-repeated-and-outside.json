@@ -1,0 +1,310 @@
+{
+ "case": "rankgpt-repeated-and-outside",
+ "paper": [
+  "Appendix F.2"
+ ],
+ "input": {
+  "call": "baseline",
+  "args": {
+   "method": "rankgpt",
+   "question": "Who designed the house?",
+   "corpus": [
+    {
+     "title": "Title 0",
+     "text": "Short text number 0."
+    },
+    {
+     "title": "Title 1",
+     "text": "Short text number 1."
+    },
+    {
+     "title": "Title 2",
+     "text": "Short text number 2."
+    },
+    {
+     "title": "Title 3",
+     "text": "Short text number 3."
+    },
+    {
+     "title": "Title 4",
+     "text": "Short text number 4."
+    },
+    {
+     "title": "Title 5",
+     "text": "Short text number 5."
+    },
+    {
+     "title": "Title 6",
+     "text": "Short text number 6."
+    },
+    {
+     "title": "Title 7",
+     "text": "Short text number 7."
+    },
+    {
+     "title": "Title 8",
+     "text": "Short text number 8."
+    },
+    {
+     "title": "Title 9",
+     "text": "Short text number 9."
+    },
+    {
+     "title": "Title 10",
+     "text": "Short text number 10."
+    },
+    {
+     "title": "Title 11",
+     "text": "Short text number 11."
+    },
+    {
+     "title": "Title 12",
+     "text": "Short text number 12."
+    },
+    {
+     "title": "Title 13",
+     "text": "Short text number 13."
+    },
+    {
+     "title": "Title 14",
+     "text": "Short text number 14."
+    },
+    {
+     "title": "Title 15",
+     "text": "Short text number 15."
+    },
+    {
+     "title": "Title 16",
+     "text": "Short text number 16."
+    },
+    {
+     "title": "Title 17",
+     "text": "Short text number 17."
+    },
+    {
+     "title": "Title 18",
+     "text": "Short text number 18."
+    },
+    {
+     "title": "Title 19",
+     "text": "Short text number 19."
+    },
+    {
+     "title": "Title 20",
+     "text": "Short text number 20."
+    },
+    {
+     "title": "Title 21",
+     "text": "Short text number 21."
+    },
+    {
+     "title": "Title 22",
+     "text": "Short text number 22."
+    },
+    {
+     "title": "Title 23",
+     "text": "Short text number 23."
+    },
+    {
+     "title": "Title 24",
+     "text": "Short text number 24."
+    },
+    {
+     "title": "Title 25",
+     "text": "Short text number 25."
+    },
+    {
+     "title": "Title 26",
+     "text": "Short text number 26."
+    },
+    {
+     "title": "Title 27",
+     "text": "Short text number 27."
+    },
+    {
+     "title": "Title 28",
+     "text": "Short text number 28."
+    },
+    {
+     "title": "Title 29",
+     "text": "Short text number 29."
+    },
+    {
+     "title": "Title 30",
+     "text": "Short text number 30."
+    },
+    {
+     "title": "Title 31",
+     "text": "Short text number 31."
+    },
+    {
+     "title": "Title 32",
+     "text": "Short text number 32."
+    },
+    {
+     "title": "Title 33",
+     "text": "Short text number 33."
+    },
+    {
+     "title": "Title 34",
+     "text": "Short text number 34."
+    },
+    {
+     "title": "Title 35",
+     "text": "Short text number 35."
+    },
+    {
+     "title": "Title 36",
+     "text": "Short text number 36."
+    },
+    {
+     "title": "Title 37",
+     "text": "Short text number 37."
+    },
+    {
+     "title": "Title 38",
+     "text": "Short text number 38."
+    },
+    {
+     "title": "Title 39",
+     "text": "Short text number 39."
+    },
+    {
+     "title": "Title 40",
+     "text": "Short text number 40."
+    },
+    {
+     "title": "Title 41",
+     "text": "Short text number 41."
+    },
+    {
+     "title": "Title 42",
+     "text": "Short text number 42."
+    },
+    {
+     "title": "Title 43",
+     "text": "Short text number 43."
+    },
+    {
+     "title": "Title 44",
+     "text": "Short text number 44."
+    },
+    {
+     "title": "Title 45",
+     "text": "Short text number 45."
+    },
+    {
+     "title": "Title 46",
+     "text": "Short text number 46."
+    },
+    {
+     "title": "Title 47",
+     "text": "Short text number 47."
+    },
+    {
+     "title": "Title 48",
+     "text": "Short text number 48."
+    },
+    {
+     "title": "Title 49",
+     "text": "Short text number 49."
+    },
+    {
+     "title": "Title 50",
+     "text": "Short text number 50."
+    },
+    {
+     "title": "Title 51",
+     "text": "Short text number 51."
+    },
+    {
+     "title": "Title 52",
+     "text": "Short text number 52."
+    },
+    {
+     "title": "Title 53",
+     "text": "Short text number 53."
+    },
+    {
+     "title": "Title 54",
+     "text": "Short text number 54."
+    },
+    {
+     "title": "Title 55",
+     "text": "Short text number 55."
+    },
+    {
+     "title": "Title 56",
+     "text": "Short text number 56."
+    },
+    {
+     "title": "Title 57",
+     "text": "Short text number 57."
+    },
+    {
+     "title": "Title 58",
+     "text": "Short text number 58."
+    },
+    {
+     "title": "Title 59",
+     "text": "Short text number 59."
+    }
+   ],
+   "pool": [
+    24,
+    50,
+    4,
+    20,
+    8,
+    5,
+    9,
+    13,
+    36,
+    27,
+    18,
+    38,
+    35,
+    42,
+    45,
+    43,
+    37,
+    11,
+    54,
+    0,
+    53,
+    19,
+    26,
+    46,
+    10,
+    6,
+    47,
+    29,
+    3,
+    7,
+    2,
+    23,
+    56,
+    28,
+    41,
+    44,
+    16,
+    30,
+    17,
+    52,
+    1,
+    22,
+    31,
+    33,
+    55,
+    51,
+    25,
+    15,
+    12,
+    48
+   ],
+   "reply": "[51] > [7] > [0] > [7] > [3] > [120] > [50] > [1] > [9] > [2]"
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

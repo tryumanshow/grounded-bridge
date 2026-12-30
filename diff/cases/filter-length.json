@@ -1,0 +1,48 @@
+{
+ "case": "filter-length",
+ "paper": [
+  "§4.2",
+  "§4.3"
+ ],
+ "input": {
+  "call": "chain_filter",
+  "args": {
+   "mentions": [
+    [
+     "Ulm",
+     "GPE"
+    ],
+    [
+     "Rome",
+     "GPE"
+    ],
+    [
+     "NBA",
+     "ORG"
+    ],
+    [
+     "UCLA",
+     "ORG"
+    ],
+    [
+     "U.S.",
+     "GPE"
+    ],
+    [
+     "Oz",
+     "GPE"
+    ],
+    [
+     "Bonn",
+     "GPE"
+    ],
+    [
+     "Łódź",
+     "GPE"
+    ]
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

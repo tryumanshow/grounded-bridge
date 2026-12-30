@@ -1,0 +1,20 @@
+{
+ "case": "cite-inside-words-not-selected",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [8] -> Ralph Rapson, not the one of [9]"
+   ],
+   "selected": [
+    8
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

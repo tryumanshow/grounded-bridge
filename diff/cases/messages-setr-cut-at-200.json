@@ -1,0 +1,35 @@
+{
+ "case": "messages-setr-cut-at-200",
+ "paper": [
+  "Appendix F.3"
+ ],
+ "input": {
+  "call": "messages",
+  "args": {
+   "method": "setr",
+   "question": "Who designed the house?",
+   "reply": "{\"selected\":[2,1]}",
+   "corpus": [
+    {
+     "title": "Of 199",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word worx"
+    },
+    {
+     "title": "Of 200",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word wordx"
+    },
+    {
+     "title": "Of 201",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word x"
+    }
+   ],
+   "pool": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": "Appendix F: the wording that the paper gives, and the parts of the baseline prompts that it leaves out"
+}

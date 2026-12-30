@@ -1,0 +1,23 @@
+{
+ "case": "cite-order-of-chain",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [23] -> Ralph Rapson",
+    "h2: [8] -> Minneapolis",
+    "h3: [15] -> Minnesota"
+   ],
+   "selected": [
+    8,
+    23
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

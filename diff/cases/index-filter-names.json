@@ -1,0 +1,80 @@
+{
+ "case": "index-filter-names",
+ "paper": [
+  "§4.3"
+ ],
+ "input": {
+  "call": "index",
+  "args": {
+   "corpus": [
+    {
+     "title": "Passage 0",
+     "text": "Some words of passage 0."
+    },
+    {
+     "title": "Passage 1",
+     "text": "Some words of passage 1."
+    },
+    {
+     "title": "Passage 2",
+     "text": "Some words of passage 2."
+    }
+   ],
+   "mentions": [
+    [
+     [
+      "Ralph Rapson",
+      "PERSON"
+     ],
+     [
+      "RALPH  RAPSON",
+      "PERSON"
+     ],
+     [
+      "Ulm",
+      "GPE"
+     ],
+     [
+      "May 1950",
+      "ORG"
+     ],
+     [
+      "1950",
+      "DATE"
+     ]
+    ],
+    [
+     [
+      "ralph rapson",
+      "ORG"
+     ],
+     [
+      "Dutch",
+      "NORP"
+     ]
+    ],
+    [
+     [
+      "Dutch",
+      "LANGUAGE"
+     ],
+     [
+      "1984",
+      "WORK_OF_ART"
+     ]
+    ]
+   ],
+   "ask": [
+    "ralph rapson",
+    "ulm",
+    "dutch",
+    "rapson"
+   ],
+   "show": [
+    "document_frequency"
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

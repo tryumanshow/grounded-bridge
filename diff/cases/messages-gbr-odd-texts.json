@@ -1,0 +1,35 @@
+{
+ "case": "messages-gbr-odd-texts",
+ "paper": [
+  "Appendix F.1"
+ ],
+ "input": {
+  "call": "messages",
+  "args": {
+   "method": "gbr",
+   "question": "Who designed the house?",
+   "reply": "{\"chain\": [\"h1: [2] -> Ralph Rapson\"], \"selected\": [2]}",
+   "corpus": [
+    {
+     "title": "",
+     "text": "A passage without a title."
+    },
+    {
+     "title": "Two\nlines",
+     "text": "One.\nTwo.\r\nThree.\tFour."
+    },
+    {
+     "title": "Spaces",
+     "text": "  leading and trailing  "
+    }
+   ],
+   "pool": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": "Appendix F: the wording that the paper gives, and the parts of the baseline prompts that it leaves out"
+}

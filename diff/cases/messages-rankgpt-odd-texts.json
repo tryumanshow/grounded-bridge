@@ -1,0 +1,36 @@
+{
+ "case": "messages-rankgpt-odd-texts",
+ "paper": [
+  "§5",
+  "Appendix F.2"
+ ],
+ "input": {
+  "call": "messages",
+  "args": {
+   "method": "rankgpt",
+   "question": "Who designed the house?",
+   "reply": "[2] > [1]",
+   "corpus": [
+    {
+     "title": "",
+     "text": "A passage without a title."
+    },
+    {
+     "title": "Two\nlines",
+     "text": "One.\nTwo.\r\nThree.\tFour."
+    },
+    {
+     "title": "Spaces",
+     "text": "  leading and trailing  "
+    }
+   ],
+   "pool": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": "Appendix F: the wording that the paper gives, and the parts of the baseline prompts that it leaves out"
+}

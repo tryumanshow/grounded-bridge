@@ -1,0 +1,27 @@
+{
+ "case": "cite-seven",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [6] -> value 1",
+    "h2: [12] -> value 2",
+    "h3: [18] -> value 3",
+    "h4: [24] -> value 4",
+    "h5: [30] -> value 5",
+    "h6: [36] -> value 6",
+    "h7: [42] -> value 7"
+   ],
+   "selected": [
+    6,
+    12
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

@@ -1,0 +1,20 @@
+{
+ "case": "cite-only-after-arrow",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: Ralph Rapson -> see [23]"
+   ],
+   "selected": [
+    8
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

@@ -1,0 +1,31 @@
+{
+ "case": "index-long-passage",
+ "paper": [
+  "§4.3"
+ ],
+ "input": {
+  "call": "index",
+  "args": {
+   "corpus": [
+    {
+     "title": "Long passage",
+     "text": "Ralph Rapson lived here. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. The rooms are open every day and the garden is quiet in the morning. Shirley Temple visited the house with Johan Remkes."
+    },
+    {
+     "title": "Shirley Temple",
+     "text": "She was an actress in Hollywood."
+    }
+   ],
+   "ask": [
+    "ralph rapson",
+    "shirley temple",
+    "johan remkes"
+   ],
+   "show": [
+    "document_frequency"
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": "§4.3: how much of a passage the index reads"
+}

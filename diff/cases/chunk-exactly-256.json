@@ -1,0 +1,14 @@
+{
+ "case": "chunk-exactly-256",
+ "paper": [
+  "§5"
+ ],
+ "input": {
+  "call": "chunk",
+  "args": {
+   "article": "Sentence 0 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 1 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 2 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 3 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 4 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 5 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 6 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 7 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 8 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 9 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 10 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 11 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 12 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 13 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 14 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 15 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 16 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 17 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends. Sentence 18 word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 ends."
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

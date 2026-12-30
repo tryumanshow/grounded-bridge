@@ -1,0 +1,35 @@
+{
+ "case": "messages-setr-odd-texts",
+ "paper": [
+  "Appendix F.3"
+ ],
+ "input": {
+  "call": "messages",
+  "args": {
+   "method": "setr",
+   "question": "Who designed the house?",
+   "reply": "{\"selected\":[2,1]}",
+   "corpus": [
+    {
+     "title": "",
+     "text": "A passage without a title."
+    },
+    {
+     "title": "Two\nlines",
+     "text": "One.\nTwo.\r\nThree.\tFour."
+    },
+    {
+     "title": "Spaces",
+     "text": "  leading and trailing  "
+    }
+   ],
+   "pool": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": "Appendix F: the wording that the paper gives, and the parts of the baseline prompts that it leaves out"
+}

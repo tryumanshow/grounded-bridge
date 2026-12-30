@@ -1,0 +1,21 @@
+{
+ "case": "cite-inside-words-selected",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [8] -> Ralph Rapson, as [23] says too"
+   ],
+   "selected": [
+    8,
+    23
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

@@ -1,0 +1,23 @@
+{
+ "case": "cite-leading-zero-and-spaces",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [08] -> a",
+    "h2: [ 9 ] -> b",
+    "h3: [10]-> c"
+   ],
+   "selected": [
+    8,
+    10
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": "§4.2 and Appendix F.1: which spellings of a citation count"
+}

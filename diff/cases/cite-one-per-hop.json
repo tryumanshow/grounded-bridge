@@ -1,0 +1,22 @@
+{
+ "case": "cite-one-per-hop",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [8] -> designer = Ralph Rapson",
+    "h2: [23] -> Ralph Rapson died in Minneapolis"
+   ],
+   "selected": [
+    8,
+    23
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

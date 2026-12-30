@@ -1,0 +1,88 @@
+{
+ "case": "filter-types",
+ "paper": [
+  "Figure 1",
+  "§4.2"
+ ],
+ "input": {
+  "call": "chain_filter",
+  "args": {
+   "mentions": [
+    [
+     "Name of person",
+     "PERSON"
+    ],
+    [
+     "Name of org",
+     "ORG"
+    ],
+    [
+     "Name of gpe",
+     "GPE"
+    ],
+    [
+     "Name of loc",
+     "LOC"
+    ],
+    [
+     "Name of work_of_art",
+     "WORK_OF_ART"
+    ],
+    [
+     "Name of fac",
+     "FAC"
+    ],
+    [
+     "Name of event",
+     "EVENT"
+    ],
+    [
+     "Name of norp",
+     "NORP"
+    ],
+    [
+     "Name of product",
+     "PRODUCT"
+    ],
+    [
+     "Name of law",
+     "LAW"
+    ],
+    [
+     "Name of date",
+     "DATE"
+    ],
+    [
+     "Name of time",
+     "TIME"
+    ],
+    [
+     "Name of cardinal",
+     "CARDINAL"
+    ],
+    [
+     "Name of ordinal",
+     "ORDINAL"
+    ],
+    [
+     "Name of money",
+     "MONEY"
+    ],
+    [
+     "Name of percent",
+     "PERCENT"
+    ],
+    [
+     "Name of quantity",
+     "QUANTITY"
+    ],
+    [
+     "Name of language",
+     "LANGUAGE"
+    ]
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

@@ -1,0 +1,43 @@
+{
+ "case": "filter-dates-plain",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "chain_filter",
+  "args": {
+   "mentions": [
+    [
+     "January",
+     "ORG"
+    ],
+    [
+     "1950",
+     "PRODUCT"
+    ],
+    [
+     "1,000",
+     "ORG"
+    ],
+    [
+     "1950 1951",
+     "ORG"
+    ],
+    [
+     "August",
+     "PERSON"
+    ],
+    [
+     "Augustus",
+     "PERSON"
+    ],
+    [
+     "1984 Games",
+     "EVENT"
+    ]
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

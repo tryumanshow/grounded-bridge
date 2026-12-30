@@ -1,0 +1,150 @@
+{
+ "case": "probe-control-two-questions",
+ "paper": [
+  "§3"
+ ],
+ "input": {
+  "call": "probe",
+  "args": {
+   "corpus": [
+    {
+     "title": "Castricum",
+     "text": "Castricum is a town in North Holland."
+    },
+    {
+     "title": "Commissioner",
+     "text": "Johan Remkes led the government of North Holland."
+    },
+    {
+     "title": "Kiss and Tell",
+     "text": "Shirley Temple plays Corliss Archer in this film."
+    },
+    {
+     "title": "Protocol",
+     "text": "Shirley Temple served the government as chief of protocol."
+    },
+    {
+     "title": "Rapson House",
+     "text": "The house was designed by Ralph Rapson."
+    },
+    {
+     "title": "Architect",
+     "text": "Ralph Rapson died in Minneapolis."
+    },
+    {
+     "title": "Erik Hort",
+     "text": "Erik Hort was born in Montebello."
+    },
+    {
+     "title": "Village",
+     "text": "Montebello is part of Rockland County."
+    },
+    {
+     "title": "Place 0",
+     "text": "The charge of the government was known in city records."
+    },
+    {
+     "title": "Place 1",
+     "text": "The county of the birthplace was known in part records."
+    },
+    {
+     "title": "Place 2",
+     "text": "The woman of the film was known in position records."
+    },
+    {
+     "title": "Place 3",
+     "text": "The architect of the house was known in town records."
+    },
+    {
+     "title": "Place 4",
+     "text": "The place of the town was known in north records."
+    },
+    {
+     "title": "Place 5",
+     "text": "The office of the city was known in state records."
+    },
+    {
+     "title": "Place 6",
+     "text": "The film of the woman was known in year records."
+    },
+    {
+     "title": "Place 7",
+     "text": "The position of the government was known in country records."
+    },
+    {
+     "title": "Place 8",
+     "text": "The player of the club was known in county records."
+    },
+    {
+     "title": "Place 9",
+     "text": "The designer of the house was known in city records."
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Who was in charge of the place where Castricum is located?",
+     "hops": [
+      {
+       "answer": "North Holland",
+       "gold": 0
+      },
+      {
+       "answer": "Johan Remkes",
+       "gold": 1
+      }
+     ],
+     "pool": [
+      0,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      1,
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+     "hops": [
+      {
+       "answer": "Shirley Temple",
+       "gold": 2
+      },
+      {
+       "answer": "Chief of Protocol",
+       "gold": 3
+      }
+     ],
+     "pool": [
+      2,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      3,
+      17
+     ]
+    }
+   ],
+   "show": [
+    "control"
+   ]
+  }
+ },
+ "compare": {
+  "abs": 1e-09
+ },
+ "known_difference": null
+}

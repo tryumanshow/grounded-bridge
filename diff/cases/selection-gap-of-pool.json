@@ -1,0 +1,794 @@
+{
+ "case": "selection-gap-of-pool",
+ "paper": [
+  "§1",
+  "§3"
+ ],
+ "input": {
+  "call": "diagnose",
+  "args": {
+   "corpus": [
+    {
+     "title": "Castricum",
+     "text": "Castricum is a seaside town and municipality in the province of North Holland in the Netherlands. It has a long beach on the North Sea and a station on the railway line between Amsterdam and Alkmaar. Farmers have worked the dunes around the town for more than a thousand years, and bulbs are still grown there."
+    },
+    {
+     "title": "Provincial commissioner",
+     "text": "Johan Remkes was the King's Commissioner of North Holland for eight years and led the provincial government in Haarlem. Before that he had been Minister of the Interior, and later he became acting mayor of The Hague."
+    },
+    {
+     "title": "Kiss and Tell",
+     "text": "Kiss and Tell is a 1945 American comedy film in which Shirley Temple plays the teenager Corliss Archer.\nThe story began as a play on Broadway and was followed by a second film four years later."
+    },
+    {
+     "title": "Chief of Protocol",
+     "text": "Shirley Temple served as Chief of Protocol of the United States after she had been ambassador to Ghana. The office arranges the visits of foreign leaders to Washington."
+    },
+    {
+     "title": "Rapson House",
+     "text": "The Rapson House is a glass and timber dwelling above a river valley. It was designed by Ralph Rapson for his own family and finished in 1974."
+    },
+    {
+     "title": "Ralph Rapson",
+     "text": "Ralph Rapson was an American architect who led the school of architecture at the University of Minnesota for thirty years. He died in Minneapolis at the age of 93."
+    },
+    {
+     "title": "Guthrie Theater",
+     "text": "The first Guthrie Theater in Minneapolis was drawn by Ralph Rapson and opened in 1963 with a performance of Hamlet."
+    },
+    {
+     "title": "Erik Hort",
+     "text": "Erik Hort is an American soccer player who was born in Montebello and played for several clubs in New Jersey."
+    },
+    {
+     "title": "Montebello, New York",
+     "text": "Montebello is a village in Rockland County in the state of New York. It lies north of Airmont and east of Hillburn."
+    },
+    {
+     "title": "Haarlem",
+     "text": "Haarlem is the capital of North Holland. The city stands on the river Spaarne and is known for its tulips and for the painter Frans Hals."
+    },
+    {
+     "title": "Alkmaar",
+     "text": "Alkmaar is a city in North Holland that is known for its cheese market on Friday mornings."
+    },
+    {
+     "title": "Lake Vostok",
+     "text": "Lake Vostok is the largest lake under the ice of Antarctica. Russian scientists reached its water in 2012 after drilling for more than twenty years."
+    },
+    {
+     "title": "Museum of glass (Lisbon, 0)",
+     "text": "Marta Lindqvist founded a museum of glass in Lisbon in 1850. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "School for sailors (Krakow, 1)",
+     "text": "Krakow was home to Pavel Delacroix, who wrote letters about a school for sailors. They were printed in 1871."
+    },
+    {
+     "title": "Printing house (Bergen, 2)",
+     "text": "The city council of Bergen bought a printing house from Ingrid Gallagher.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Botanical garden (Toulouse, 3)",
+     "text": "Tomas Horvath founded a botanical garden in Toulouse in 1853. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Railway workshop (Valencia, 4)",
+     "text": "Valencia was home to Leila Petrov, who wrote letters about a railway workshop. They were printed in 1874."
+    },
+    {
+     "title": "Public library (Dresden, 5)",
+     "text": "The city council of Dresden bought a public library from Oscar Ibrahim.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Small observatory (Bologna, 6)",
+     "text": "Hanna Keller founded a small observatory in Bologna in 1856. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Theatre for children (Antwerp, 7)",
+     "text": "Antwerp was home to Viktor Sandoval, who wrote letters about a theatre for children. They were printed in 1877."
+    },
+    {
+     "title": "Museum of glass (Galway, 8)",
+     "text": "The city council of Galway bought a museum of glass from Nadia Jansen.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "School for sailors (Tampere, 9)",
+     "text": "Felix Novak founded a school for sailors in Tampere in 1859. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Printing house (Lisbon, 10)",
+     "text": "Lisbon was home to Clara Whitaker, who wrote letters about a printing house. They were printed in 1880."
+    },
+    {
+     "title": "Botanical garden (Krakow, 11)",
+     "text": "The city council of Krakow bought a botanical garden from Emil Kowalski.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Railway workshop (Bergen, 12)",
+     "text": "Rosa Bergstrom founded a railway workshop in Bergen in 1862. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Public library (Toulouse, 13)",
+     "text": "Toulouse was home to Anton Yamamoto, who wrote letters about a public library. They were printed in 1883."
+    },
+    {
+     "title": "Small observatory (Valencia, 14)",
+     "text": "The city council of Valencia bought a small observatory from Greta Moreau.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Theatre for children (Dresden, 15)",
+     "text": "Hugo Marchetti founded a theatre for children in Dresden in 1865. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Museum of glass (Bologna, 16)",
+     "text": "Bologna was home to Irene Castellano, who wrote letters about a museum of glass. They were printed in 1886."
+    },
+    {
+     "title": "School for sailors (Antwerp, 17)",
+     "text": "The city council of Antwerp bought a school for sailors from Lukas Navarro.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Printing house (Galway, 18)",
+     "text": "Paula Okafor founded a printing house in Galway in 1868. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Botanical garden (Tampere, 19)",
+     "text": "Tampere was home to Simon Fischer, who wrote letters about a botanical garden. They were printed in 1889."
+    },
+    {
+     "title": "Railway workshop (Lisbon, 20)",
+     "text": "The city council of Lisbon bought a railway workshop from Marta Lindqvist.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Public library (Krakow, 21)",
+     "text": "Pavel Delacroix founded a public library in Krakow in 1871. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Small observatory (Bergen, 22)",
+     "text": "Bergen was home to Ingrid Gallagher, who wrote letters about a small observatory. They were printed in 1892."
+    },
+    {
+     "title": "Theatre for children (Toulouse, 23)",
+     "text": "The city council of Toulouse bought a theatre for children from Tomas Horvath.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Museum of glass (Valencia, 24)",
+     "text": "Leila Petrov founded a museum of glass in Valencia in 1874. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "School for sailors (Dresden, 25)",
+     "text": "Dresden was home to Oscar Ibrahim, who wrote letters about a school for sailors. They were printed in 1895."
+    },
+    {
+     "title": "Printing house (Bologna, 26)",
+     "text": "The city council of Bologna bought a printing house from Hanna Keller.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Botanical garden (Antwerp, 27)",
+     "text": "Viktor Sandoval founded a botanical garden in Antwerp in 1877. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Railway workshop (Galway, 28)",
+     "text": "Galway was home to Nadia Jansen, who wrote letters about a railway workshop. They were printed in 1898."
+    },
+    {
+     "title": "Public library (Tampere, 29)",
+     "text": "The city council of Tampere bought a public library from Felix Novak.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Small observatory (Lisbon, 30)",
+     "text": "Clara Whitaker founded a small observatory in Lisbon in 1880. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Theatre for children (Krakow, 31)",
+     "text": "Krakow was home to Emil Kowalski, who wrote letters about a theatre for children. They were printed in 1901."
+    },
+    {
+     "title": "Museum of glass (Bergen, 32)",
+     "text": "The city council of Bergen bought a museum of glass from Rosa Bergstrom.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "School for sailors (Toulouse, 33)",
+     "text": "Anton Yamamoto founded a school for sailors in Toulouse in 1883. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Printing house (Valencia, 34)",
+     "text": "Valencia was home to Greta Moreau, who wrote letters about a printing house. They were printed in 1904."
+    },
+    {
+     "title": "Botanical garden (Dresden, 35)",
+     "text": "The city council of Dresden bought a botanical garden from Hugo Marchetti.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Railway workshop (Bologna, 36)",
+     "text": "Irene Castellano founded a railway workshop in Bologna in 1886. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Public library (Antwerp, 37)",
+     "text": "Antwerp was home to Lukas Navarro, who wrote letters about a public library. They were printed in 1907."
+    },
+    {
+     "title": "Small observatory (Galway, 38)",
+     "text": "The city council of Galway bought a small observatory from Paula Okafor.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Theatre for children (Tampere, 39)",
+     "text": "Simon Fischer founded a theatre for children in Tampere in 1889. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Museum of glass (Lisbon, 40)",
+     "text": "Lisbon was home to Marta Lindqvist, who wrote letters about a museum of glass. They were printed in 1910."
+    },
+    {
+     "title": "School for sailors (Krakow, 41)",
+     "text": "The city council of Krakow bought a school for sailors from Pavel Delacroix.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Printing house (Bergen, 42)",
+     "text": "Ingrid Gallagher founded a printing house in Bergen in 1892. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Botanical garden (Toulouse, 43)",
+     "text": "Toulouse was home to Tomas Horvath, who wrote letters about a botanical garden. They were printed in 1913."
+    },
+    {
+     "title": "Railway workshop (Valencia, 44)",
+     "text": "The city council of Valencia bought a railway workshop from Leila Petrov.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Public library (Dresden, 45)",
+     "text": "Oscar Ibrahim founded a public library in Dresden in 1895. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Small observatory (Bologna, 46)",
+     "text": "Bologna was home to Hanna Keller, who wrote letters about a small observatory. They were printed in 1916."
+    },
+    {
+     "title": "Theatre for children (Antwerp, 47)",
+     "text": "The city council of Antwerp bought a theatre for children from Viktor Sandoval.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Museum of glass (Galway, 48)",
+     "text": "Nadia Jansen founded a museum of glass in Galway in 1898. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "School for sailors (Tampere, 49)",
+     "text": "Tampere was home to Felix Novak, who wrote letters about a school for sailors. They were printed in 1919."
+    },
+    {
+     "title": "Printing house (Lisbon, 50)",
+     "text": "The city council of Lisbon bought a printing house from Clara Whitaker.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Botanical garden (Krakow, 51)",
+     "text": "Emil Kowalski founded a botanical garden in Krakow in 1901. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Railway workshop (Bergen, 52)",
+     "text": "Bergen was home to Rosa Bergstrom, who wrote letters about a railway workshop. They were printed in 1922."
+    },
+    {
+     "title": "Public library (Toulouse, 53)",
+     "text": "The city council of Toulouse bought a public library from Anton Yamamoto.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Small observatory (Valencia, 54)",
+     "text": "Greta Moreau founded a small observatory in Valencia in 1904. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Theatre for children (Dresden, 55)",
+     "text": "Dresden was home to Hugo Marchetti, who wrote letters about a theatre for children. They were printed in 1925."
+    },
+    {
+     "title": "Museum of glass (Bologna, 56)",
+     "text": "The city council of Bologna bought a museum of glass from Irene Castellano.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "School for sailors (Antwerp, 57)",
+     "text": "Lukas Navarro founded a school for sailors in Antwerp in 1907. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Printing house (Galway, 58)",
+     "text": "Galway was home to Paula Okafor, who wrote letters about a printing house. They were printed in 1928."
+    },
+    {
+     "title": "Botanical garden (Tampere, 59)",
+     "text": "The city council of Tampere bought a botanical garden from Simon Fischer.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Railway workshop (Lisbon, 60)",
+     "text": "Marta Lindqvist founded a railway workshop in Lisbon in 1910. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Public library (Krakow, 61)",
+     "text": "Krakow was home to Pavel Delacroix, who wrote letters about a public library. They were printed in 1931."
+    },
+    {
+     "title": "Small observatory (Bergen, 62)",
+     "text": "The city council of Bergen bought a small observatory from Ingrid Gallagher.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Theatre for children (Toulouse, 63)",
+     "text": "Tomas Horvath founded a theatre for children in Toulouse in 1913. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Museum of glass (Valencia, 64)",
+     "text": "Valencia was home to Leila Petrov, who wrote letters about a museum of glass. They were printed in 1934."
+    },
+    {
+     "title": "School for sailors (Dresden, 65)",
+     "text": "The city council of Dresden bought a school for sailors from Oscar Ibrahim.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Printing house (Bologna, 66)",
+     "text": "Hanna Keller founded a printing house in Bologna in 1916. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Botanical garden (Antwerp, 67)",
+     "text": "Antwerp was home to Viktor Sandoval, who wrote letters about a botanical garden. They were printed in 1937."
+    },
+    {
+     "title": "Railway workshop (Galway, 68)",
+     "text": "The city council of Galway bought a railway workshop from Nadia Jansen.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Public library (Tampere, 69)",
+     "text": "Felix Novak founded a public library in Tampere in 1919. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Small observatory (Lisbon, 70)",
+     "text": "Lisbon was home to Clara Whitaker, who wrote letters about a small observatory. They were printed in 1940."
+    },
+    {
+     "title": "Theatre for children (Krakow, 71)",
+     "text": "The city council of Krakow bought a theatre for children from Emil Kowalski.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Museum of glass (Bergen, 72)",
+     "text": "Rosa Bergstrom founded a museum of glass in Bergen in 1922. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "School for sailors (Toulouse, 73)",
+     "text": "Toulouse was home to Anton Yamamoto, who wrote letters about a school for sailors. They were printed in 1943."
+    },
+    {
+     "title": "Printing house (Valencia, 74)",
+     "text": "The city council of Valencia bought a printing house from Greta Moreau.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    },
+    {
+     "title": "Botanical garden (Dresden, 75)",
+     "text": "Hugo Marchetti founded a botanical garden in Dresden in 1925. The building burned down twice and was rebuilt with the money of its visitors, who came from every part of the country to see what had been collected there over the years."
+    },
+    {
+     "title": "Railway workshop (Bologna, 76)",
+     "text": "Bologna was home to Irene Castellano, who wrote letters about a railway workshop. They were printed in 1946."
+    },
+    {
+     "title": "Public library (Antwerp, 77)",
+     "text": "The city council of Antwerp bought a public library from Lukas Navarro.\nIt is open to visitors from spring to autumn, and in winter the staff repair what the summer has worn out; a guide in five languages tells the history of the place from its first days."
+    }
+   ],
+   "questions": [
+    {
+     "question": "Who was in charge of the place where Castricum is located?",
+     "gold": [
+      0,
+      1
+     ],
+     "pool": [
+      0,
+      10,
+      9,
+      53,
+      31,
+      62,
+      18,
+      21,
+      80,
+      24,
+      58,
+      19,
+      76,
+      39,
+      16,
+      23,
+      67,
+      65,
+      78,
+      27,
+      17,
+      47,
+      79,
+      15,
+      64,
+      48,
+      81,
+      26,
+      52,
+      68,
+      49,
+      69,
+      84,
+      87,
+      37,
+      61,
+      75,
+      14,
+      71,
+      20,
+      1,
+      30,
+      38,
+      85,
+      46,
+      66,
+      88,
+      77,
+      86,
+      83
+     ]
+    },
+    {
+     "question": "Who played Corliss Archer and what was the government office of Shirley Temple?",
+     "gold": [
+      2,
+      3
+     ],
+     "pool": [
+      2,
+      27,
+      77,
+      65,
+      33,
+      55,
+      31,
+      74,
+      87,
+      17,
+      21,
+      11,
+      52,
+      85,
+      56,
+      75,
+      70,
+      16,
+      82,
+      81,
+      29,
+      42,
+      88,
+      54,
+      83,
+      15,
+      58,
+      69,
+      84,
+      53,
+      48,
+      78,
+      40,
+      30,
+      57,
+      36,
+      3,
+      68,
+      34,
+      13,
+      41,
+      60,
+      22,
+      19,
+      43,
+      66,
+      25,
+      73,
+      20,
+      89
+     ]
+    },
+    {
+     "question": "In which city did the architect of the Rapson House die?",
+     "gold": [
+      4,
+      5
+     ],
+     "pool": [
+      45,
+      4,
+      48,
+      12,
+      5,
+      30,
+      65,
+      80,
+      8,
+      59,
+      52,
+      28,
+      77,
+      18,
+      70,
+      62,
+      84,
+      63,
+      37,
+      79,
+      42,
+      82,
+      74,
+      15,
+      24,
+      16,
+      25,
+      40,
+      22,
+      6,
+      19,
+      33,
+      50,
+      69,
+      73,
+      87,
+      88,
+      21,
+      46,
+      83,
+      35,
+      51,
+      13,
+      7,
+      67,
+      66,
+      36,
+      56,
+      81,
+      34
+     ]
+    },
+    {
+     "question": "Which village in Rockland County was the soccer player Erik Hort born in?",
+     "gold": [
+      7,
+      8
+     ],
+     "pool": [
+      45,
+      4,
+      48,
+      12,
+      5,
+      30,
+      65,
+      80,
+      8,
+      59,
+      52,
+      28,
+      77,
+      18,
+      70,
+      62,
+      84,
+      63,
+      37,
+      79,
+      42,
+      82,
+      74,
+      15,
+      24,
+      16,
+      25,
+      40,
+      22,
+      6,
+      19,
+      33,
+      50,
+      69,
+      73,
+      87,
+      88,
+      21,
+      46,
+      83,
+      35,
+      51,
+      13,
+      7,
+      67,
+      66,
+      36,
+      56,
+      81,
+      34
+     ]
+    },
+    {
+     "question": "Which capital on the river Spaarne is known for its tulips?",
+     "gold": [
+      9
+     ],
+     "pool": [
+      0,
+      10,
+      9,
+      53,
+      31,
+      62,
+      18,
+      21,
+      80,
+      24,
+      58,
+      19,
+      76,
+      39,
+      16,
+      23,
+      67,
+      65,
+      78,
+      27,
+      17,
+      47,
+      79,
+      15,
+      64,
+      48,
+      81,
+      26,
+      52,
+      68,
+      49,
+      69,
+      84,
+      87,
+      37,
+      61,
+      75,
+      14,
+      71,
+      20,
+      1,
+      30,
+      38,
+      85,
+      46,
+      66,
+      88,
+      77,
+      86,
+      83
+     ]
+    },
+    {
+     "question": "Which lake under the ice did Russian scientists reach?",
+     "gold": [
+      11
+     ],
+     "pool": [
+      2,
+      27,
+      77,
+      65,
+      33,
+      55,
+      31,
+      74,
+      87,
+      17,
+      21,
+      11,
+      52,
+      85,
+      56,
+      75,
+      70,
+      16,
+      82,
+      81,
+      29,
+      42,
+      88,
+      54,
+      83,
+      15,
+      58,
+      69,
+      84,
+      53,
+      48,
+      78,
+      40,
+      30,
+      57,
+      36,
+      3,
+      68,
+      34,
+      13,
+      41,
+      60,
+      22,
+      19,
+      43,
+      66,
+      25,
+      73,
+      20,
+      89
+     ]
+    },
+    {
+     "question": "Which theater opened with Hamlet?",
+     "gold": [
+      6,
+      10
+     ],
+     "pool": [
+      45,
+      4,
+      48,
+      12,
+      5,
+      30,
+      65,
+      80,
+      8,
+      59,
+      52,
+      28,
+      77,
+      18,
+      70,
+      62,
+      84,
+      63,
+      37,
+      79,
+      42,
+      82,
+      74,
+      15,
+      24,
+      16,
+      25,
+      40,
+      22,
+      6,
+      19,
+      33,
+      50,
+      69,
+      73,
+      87,
+      88,
+      21,
+      46,
+      83,
+      35,
+      51,
+      13,
+      7,
+      67,
+      66,
+      36,
+      56,
+      81,
+      34
+     ]
+    }
+   ],
+   "show": [
+    "selection_gap"
+   ]
+  }
+ },
+ "compare": {
+  "abs": 1e-09
+ },
+ "known_difference": null
+}

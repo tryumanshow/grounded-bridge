@@ -1,0 +1,134 @@
+{
+ "architecture": {
+  "exceptions": [],
+  "limits": {
+   "function_lines": 80,
+   "module_lines": 500,
+   "modules_per_dir": 12
+  },
+  "packages": [
+   "grounded_bridge"
+  ],
+  "units": [
+   {
+    "may_use": [],
+    "name": "core",
+    "path": "grounded_bridge.core",
+    "role": "Contracts, settings, errors and passages. No model calls and no IO.",
+    "traits": [
+     "pure"
+    ]
+   },
+   {
+    "may_use": [
+     "core"
+    ],
+    "name": "prompts",
+    "path": "grounded_bridge.prompts",
+    "role": "Prompt texts and the forms of their replies. Calls no model and reads no file.",
+    "traits": [
+     "pure"
+    ]
+   },
+   {
+    "may_use": [
+     "core"
+    ],
+    "name": "index",
+    "path": "grounded_bridge.index",
+    "role": "Which entities a passage holds, and their document frequencies; saves and loads them. Knows no method.",
+    "traits": []
+   },
+   {
+    "may_use": [
+     "core",
+     "prompts",
+     "index"
+    ],
+    "name": "method",
+    "path": "grounded_bridge.method",
+    "role": "The method: chain, grounding, selection. Knows no provider and reads no file.",
+    "traits": [
+     "pure"
+    ]
+   },
+   {
+    "may_use": [
+     "core",
+     "prompts",
+     "method"
+    ],
+    "name": "baselines",
+    "path": "grounded_bridge.baselines",
+    "role": "The rerankers of the comparison behind the same contract. Knows no provider.",
+    "traits": [
+     "pure"
+    ]
+   },
+   {
+    "may_use": [
+     "core"
+    ],
+    "name": "retrieval",
+    "path": "grounded_bridge.retrieval",
+    "role": "Pools by cosine similarity. Knows no embedding model by name.",
+    "traits": [
+     "pure"
+    ]
+   },
+   {
+    "may_use": [
+     "core"
+    ],
+    "name": "adapters",
+    "path": "grounded_bridge.adapters",
+    "role": "Real models behind the contracts. No reranking logic.",
+    "traits": []
+   },
+   {
+    "may_use": [
+     "core",
+     "prompts",
+     "index",
+     "method",
+     "baselines"
+    ],
+    "name": "evaluation",
+    "path": "grounded_bridge.evaluation",
+    "role": "Benchmarks, scores, diagnosis and ablations of the paper. Builds no provider client.",
+    "traits": []
+   },
+   {
+    "may_use": [
+     "core",
+     "prompts",
+     "index",
+     "method",
+     "adapters"
+    ],
+    "name": "app",
+    "path": "grounded_bridge.app",
+    "role": "Assembles a reranker from a corpus and settings. No method logic.",
+    "traits": []
+   },
+   {
+    "may_use": [
+     "core"
+    ],
+    "name": "testing",
+    "path": "grounded_bridge.testing",
+    "role": "Stand-ins for the contracts that need no network. Not used by the product code.",
+    "traits": [
+     "pure"
+    ]
+   }
+  ]
+ },
+ "forbidden": [
+  "cohere",
+  "langchain",
+  "litellm",
+  "mistralai",
+  "ollama"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "case": "cite-repeated",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [8] -> a",
+    "h2: [23] -> b",
+    "h3: [8] -> c",
+    "h4: [23] -> d"
+   ],
+   "selected": [
+    8,
+    23
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

@@ -1,0 +1,32 @@
+{
+ "case": "filter-length-after-spaces",
+ "paper": [
+  "§4.2",
+  "§4.3"
+ ],
+ "input": {
+  "call": "chain_filter",
+  "args": {
+   "mentions": [
+    [
+     "A  B",
+     "ORG"
+    ],
+    [
+     "A   BC",
+     "ORG"
+    ],
+    [
+     "New \n York",
+     "GPE"
+    ],
+    [
+     "NEW YORK",
+     "GPE"
+    ]
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

@@ -1,0 +1,22 @@
+{
+ "case": "bootstrap-verdict-one-question",
+ "paper": [
+  "§5"
+ ],
+ "input": {
+  "call": "bootstrap",
+  "args": {
+   "first": [
+    1.0
+   ],
+   "second": [
+    0.0
+   ],
+   "show": [
+    "verdict"
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

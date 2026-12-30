@@ -1,0 +1,12 @@
+{
+ "case": "default-encoder",
+ "paper": [
+  "§5"
+ ],
+ "input": {
+  "call": "encoder_name",
+  "args": {}
+ },
+ "compare": {},
+ "known_difference": null
+}

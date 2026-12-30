@@ -1,0 +1,38 @@
+{
+ "case": "candidates-rankgpt-cut-at-200",
+ "paper": [
+  "Appendix F"
+ ],
+ "input": {
+  "call": "messages",
+  "args": {
+   "method": "rankgpt",
+   "question": "Who designed the house?",
+   "reply": "[2] > [1]",
+   "show": [
+    "candidates"
+   ],
+   "corpus": [
+    {
+     "title": "Of 199",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word worx"
+    },
+    {
+     "title": "Of 200",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word wordx"
+    },
+    {
+     "title": "Of 201",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word x"
+    }
+   ],
+   "pool": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

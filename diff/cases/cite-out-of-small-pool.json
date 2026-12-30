@@ -1,0 +1,21 @@
+{
+ "case": "cite-out-of-small-pool",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [8] -> a",
+    "h2: [7] -> b"
+   ],
+   "selected": [
+    7
+   ],
+   "pool_size": 7
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

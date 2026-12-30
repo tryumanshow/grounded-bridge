@@ -1,0 +1,20 @@
+{
+ "case": "cite-two-numbers-not-selected",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [3] and [7] -> Ralph Rapson"
+   ],
+   "selected": [
+    3
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

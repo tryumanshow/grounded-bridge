@@ -1,0 +1,21 @@
+{
+ "case": "cite-two-numbers-with-comma",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "h1: [3], [7] -> Ralph Rapson"
+   ],
+   "selected": [
+    3,
+    7
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

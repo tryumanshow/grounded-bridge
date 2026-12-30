@@ -1,0 +1,157 @@
+{
+ "case": "fallback-seven-proposed",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "gbr",
+  "args": {
+   "question": "In which city did the architect die?",
+   "corpus": [
+    {
+     "title": "Passage 0",
+     "text": "Some words of passage 0."
+    },
+    {
+     "title": "Passage 1",
+     "text": "Some words of passage 1."
+    },
+    {
+     "title": "Passage 2",
+     "text": "Some words of passage 2."
+    },
+    {
+     "title": "Passage 3",
+     "text": "Some words of passage 3."
+    },
+    {
+     "title": "Passage 4",
+     "text": "Some words of passage 4."
+    },
+    {
+     "title": "Passage 5",
+     "text": "Some words of passage 5."
+    },
+    {
+     "title": "Passage 6",
+     "text": "Some words of passage 6."
+    },
+    {
+     "title": "Passage 7",
+     "text": "Some words of passage 7."
+    },
+    {
+     "title": "Passage 8",
+     "text": "Some words of passage 8."
+    },
+    {
+     "title": "Passage 9",
+     "text": "Some words of passage 9."
+    },
+    {
+     "title": "Passage 10",
+     "text": "Some words of passage 10."
+    },
+    {
+     "title": "Passage 11",
+     "text": "Some words of passage 11."
+    },
+    {
+     "title": "Passage 12",
+     "text": "Some words of passage 12."
+    },
+    {
+     "title": "Passage 13",
+     "text": "Some words of passage 13."
+    },
+    {
+     "title": "Passage 14",
+     "text": "Some words of passage 14."
+    },
+    {
+     "title": "Passage 15",
+     "text": "Some words of passage 15."
+    },
+    {
+     "title": "Passage 16",
+     "text": "Some words of passage 16."
+    },
+    {
+     "title": "Passage 17",
+     "text": "Some words of passage 17."
+    },
+    {
+     "title": "Passage 18",
+     "text": "Some words of passage 18."
+    },
+    {
+     "title": "Passage 19",
+     "text": "Some words of passage 19."
+    },
+    {
+     "title": "Passage 20",
+     "text": "Some words of passage 20."
+    },
+    {
+     "title": "Passage 21",
+     "text": "Some words of passage 21."
+    },
+    {
+     "title": "Passage 22",
+     "text": "Some words of passage 22."
+    },
+    {
+     "title": "Passage 23",
+     "text": "Some words of passage 23."
+    }
+   ],
+   "pool": [
+    3,
+    7,
+    0,
+    11,
+    5,
+    9,
+    1,
+    14,
+    2,
+    8,
+    6,
+    12
+   ],
+   "reply": "{\"chain\": [\"h1: designer = Ralph Rapson\", \"h2: Ralph Rapson died in Minneapolis\"], \"selected\": [7, 2, 9, 4, 1, 3, 12]}",
+   "index": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "show": [
+    "base",
+    "selected"
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

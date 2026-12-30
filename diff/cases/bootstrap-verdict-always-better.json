@@ -1,0 +1,50 @@
+{
+ "case": "bootstrap-verdict-always-better",
+ "paper": [
+  "§5"
+ ],
+ "input": {
+  "call": "bootstrap",
+  "args": {
+   "first": [
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    0.5,
+    1.0
+   ],
+   "second": [
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.5
+   ],
+   "show": [
+    "verdict"
+   ]
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

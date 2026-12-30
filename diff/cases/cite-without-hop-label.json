@@ -1,0 +1,22 @@
+{
+ "case": "cite-without-hop-label",
+ "paper": [
+  "§4.2"
+ ],
+ "input": {
+  "call": "cited",
+  "args": {
+   "chain": [
+    "[4] -> Ralph Rapson",
+    "[9] -> Minneapolis"
+   ],
+   "selected": [
+    4,
+    9
+   ],
+   "pool_size": 50
+  }
+ },
+ "compare": {},
+ "known_difference": null
+}

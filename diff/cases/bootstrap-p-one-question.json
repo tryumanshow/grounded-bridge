@@ -1,0 +1,26 @@
+{
+ "case": "bootstrap-p-one-question",
+ "paper": [
+  "§5",
+  "Table 13"
+ ],
+ "input": {
+  "call": "bootstrap",
+  "args": {
+   "first": [
+    1.0
+   ],
+   "second": [
+    0.0
+   ],
+   "show": [
+    "p_value"
+   ]
+  }
+ },
+ "compare": {
+  "abs": 0.02,
+  "basis": "p-values of two runs of 10,000 resamples with different random draws differ by up to about 3 standard errors, 0.02 here"
+ },
+ "known_difference": null
+}
