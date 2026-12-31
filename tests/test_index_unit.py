@@ -10,6 +10,7 @@ from grounded_bridge import EntityIndex, Passage
 from grounded_bridge.core.contracts import Mention
 from grounded_bridge.core.errors import ArgumentTypeError, ArgumentValueError, IndexFileError, ModelCallError
 from grounded_bridge.index.entities import keep_entities
+from grounded_bridge.index.entity_index import INDEX_FORMAT
 from grounded_bridge.testing.fakes import PhraseTagger
 
 TAGGER = PhraseTagger({"North Holland": "GPE", "Johan Remkes": "PERSON", "1998": "DATE"})
@@ -40,6 +41,24 @@ def test_title_counts_and_a_passage_counts_once() -> None:
     assert index.document_frequency("North  HOLLAND") == 2
     assert index.document_frequency("nobody") == 0
     assert len(index) == 3
+
+
+COUNTED = {"PERSON", "NORP", "FAC", "ORG", "GPE", "LOC", "PRODUCT", "EVENT", "WORK_OF_ART", "LAW"}
+NOT_COUNTED = {"LANGUAGE", "DATE", "TIME", "PERCENT", "MONEY", "QUANTITY", "ORDINAL", "CARDINAL"}
+NAMES = ["Al", "Ann", "Anna", "Ångström  LAB", "U.S.A.", "O'Neill-Smith", "The Beatles", "May", "5 May 1998", "1984"]
+
+
+def test_new_rules_for_names_need_a_new_index_format() -> None:
+    """A file of older rules is read without an error and answers differently, so only its format number can tell.
+
+    If this fails, raise INDEX_FORMAT and write the new number, types and names here.
+    """
+    kept = {label: keep_entities([Mention(name, label) for name in NAMES]) for label in COUNTED | NOT_COUNTED}
+    assert INDEX_FORMAT == 1
+    assert {label for label, names in kept.items() if names} == COUNTED
+    assert frozenset().union(*kept.values()) == {"anna", "o'neill-smith", "the beatles", "u.s.a.", "ångström lab"}
+    index = EntityIndex.build([Passage("title", "North Holland", "x"), Passage("text", " ", "North Holland")], TAGGER)
+    assert index.document_frequency("north holland") == 2  # both are read
 
 
 def test_saved_index_answers_the_same(tmp_path: Path) -> None:

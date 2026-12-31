@@ -127,6 +127,7 @@ Where the two still differ:
 - **The control of the bridge probe** is matched in length, type and frequency here, as the paper says. Their code takes the bridges of the next question.
 - **Accented letters** stay inside a word here when overlap is counted.
 - **A first-step passage outside the pool** counts as missed here and is left out there.
+- **A saved index of names.** The authors' script [saves only the names](https://github.com/jeewooyoon-raondata/GBR-AAAI27/blob/817b60ac2d7fb4913783d3277396bccb822577b3/scripts/build_corpus_ner.py#L19), not which tagger or which rules found them. If either changes, an old file is still read and can change which passages are chosen, without an error. This is a risk in their code, not something we saw go wrong. Our file records the tagger, the corpus and a format number, and one that does not fit is refused. A test fails when the rules change and the number does not (`tests/test_index_unit.py::test_new_rules_for_names_need_a_new_index_format`).
 - **A reply that is not in the asked form** is an error here. Their code returns the order of the retriever.
 - **Baseline prompts** are longer here, because the parts that the paper leaves out come from the published RankGPT prompt.
 
