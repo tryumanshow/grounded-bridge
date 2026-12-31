@@ -189,6 +189,18 @@ Aachen
 
 각 단계의 근거가 된 논문 문장은 [REPLICATION.md](REPLICATION.md#the-papers-words-behind-each-step)(영어)에 있습니다.
 
+## 아키텍처
+
+- **모듈러 모놀리스(modular monolith):** 내 프로세스 안에서 도는 라이브러리 하나이고, 단위마다 폴더가 따로 있습니다 ([`GroundedBridgeReranker`](src/grounded_bridge/method/reranker.py#L59-L184)).
+- **포트와 어댑터(ports and adapters):** 리랭커는 모델과 개체 추출기의 규격만 알고, 실제 연결은 도구별 클래스가 맡습니다 ([`LanguageModel`](src/grounded_bridge/core/contracts.py#L156-L178), [`ClaudeModel`](src/grounded_bridge/adapters/claude_model.py#L19-L93)).
+- **import 방향**은 왼쪽에서 오른쪽뿐이고 테스트로 확인합니다: `retrieval`, `evaluation`, `app`, `testing` → `baselines`, `adapters` → `method` → `prompts`, `index` → `core`. 아래 이유는 설계를 확정한 뒤에 적었습니다.
+
+| 선택 | 이유 | 고르지 않은 방법 | 대가 | 누구의 이유 |
+|---|---|---|---|---|
+| 어떤 검색기의 결과든 받아서 순위를 다시 매깁니다. | 검색이 끝난 뒤에 동작하므로 지금 쓰는 검색을 그대로 둘 수 있습니다. | 검색과 리랭커를 하나로 묶는 방법. | 검색이 놓친 문서는 되찾을 수 없습니다. | 논문 |
+| 모델을 호출하는 단계(`reason`)와 호출하지 않는 단계(`select`)를 나눴습니다. | 모델을 다시 호출하지 않고 둘째 단계만 다른 설정으로 반복할 수 있습니다. | 둘을 한꺼번에만 하는 메서드 하나. | 직접 나눠 호출할 때는 두 단계에 같은 문서를 넘겨야 합니다. | 우리 |
+| 문서 전체의 이름을 한 번만 뽑아 색인에 보관합니다. | 어떤 이름이 드문지는 찾은 문서만이 아니라 문서 전체를 봐야 알 수 있습니다. | 질문마다 이름을 다시 뽑는 방법. | 문서가 바뀌면 색인을 다시 만들어야 합니다. | 논문 |
+
 ## 논문이 명확하지 않은 부분과 우리의 선택
 
 | 논문 | 구현 선택 | 이유 |

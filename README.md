@@ -189,6 +189,18 @@ Aachen
 
 The sentences of the paper behind each step are in [REPLICATION.md](REPLICATION.md#the-papers-words-behind-each-step).
 
+## Architecture
+
+- **Modular monolith:** one library that runs inside your process, with a folder for each part ([`GroundedBridgeReranker`](src/grounded_bridge/method/reranker.py#L59-L184)).
+- **Ports and adapters:** the reranker knows only contracts for the model and the entity tagger, and a class for each tool fulfils them ([`LanguageModel`](src/grounded_bridge/core/contracts.py#L156-L178), [`ClaudeModel`](src/grounded_bridge/adapters/claude_model.py#L19-L93)).
+- **Direction of imports**, from left to right only, checked by a test: `retrieval`, `evaluation`, `app`, `testing` → `baselines`, `adapters` → `method` → `prompts`, `index` → `core`. We wrote the reasons below down only after the design was fixed.
+
+| Choice | Why | What we did not choose | What it costs | Whose reason |
+|---|---|---|---|---|
+| The reranker takes the results of any retriever. | It works after the search, so you can keep the search you have. | A search and a reranker built as one. | It cannot bring back a passage that the search missed. | the paper's |
+| The step that calls the model (`reason`) and the step that does not (`select`) are separate. | You can repeat the second with other settings without another model call. | One method that only does both. | If you call them yourself, you have to pass the same passages to both. | ours |
+| The names in the corpus are extracted once and kept in an index. | The rare names have to be known for the whole corpus, not only for the passages found. | Extracting names again for every question. | When the corpus changes, the index has to be built again. | the paper's |
+
 ## Where the paper is unclear, and what we chose
 
 | The paper | Our choice | Why |
